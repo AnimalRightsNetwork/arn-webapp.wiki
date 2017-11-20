@@ -6,7 +6,7 @@ The Animal Rights Network is a platform to unite the animal rights activism comm
     - organization profiles, introductions, social media and website links, donation buttons, ...
 - detailed overview of animal rights events, filtered by location, time, preferences, ...
     - different views like calendar, list and map view
-- communication, planning and discussion features for activists, possibly including end-to-end encryption
+- communication, planning and discussion features for activists, eventually including end-to-end encryption
 - many more
 
 ## Contribution
