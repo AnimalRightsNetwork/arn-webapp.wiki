@@ -50,7 +50,7 @@ These test classes can be generated manually:
 Rails also generates [fixture files](http://guides.rubyonrails.org/testing.html#the-low-down-on-fixtures) to specify test data.
 
 ### Editor
-Having an editor with syntax highlighting and Rails support may help the development speed and satisfaction. I'm using [Vim](http://www.vim.org/) with [tmux](/tmux/tmux) and a bunch of plugins both on the production server and my local machine. My configuration files can be found [here](/Salatfreak/terminal-config).
+Having an editor with syntax highlighting and Rails support may help the development speed and satisfaction. I'm using [Vim](http://www.vim.org/) with [tmux](/tmux/tmux) and a bunch of plugins both on the production server and my local machine.
 
 ## Disclaimer
 I'm not an expert myself. Even though I'm studying computer science, I have no professional experience with Rails and web development in general. Please point out any bad practices, inconsistencies and general suggestions for improvement to me, so that I can grow as a developer and make this project even more maintainable, secure and successful. Breaking with these guidelines is not fatal. I will probably have to consult them myself every now and then to stay on the right track :stuck_out_tongue:
